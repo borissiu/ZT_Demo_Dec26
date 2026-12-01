@@ -54,7 +54,7 @@ Zero Trust Access Gateway
     + If things go well, you should see "webagent01" in "user" field
 
 Cherry Studio
-+ Type the following in the chat bot
++ Type the following in the chatbot
   + What time is it?
     + Question : Do you notice anything special?
 
@@ -67,9 +67,9 @@ Syslog Watcher
   + Question : What is MCP call quota per minute?
 
 Cherry Studio
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support)
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
-+ Type the following in the chat bot
++ Type the following in the chatbot
   + What time is it?
     + Question : Does DeepSeek notice something bad?
   + Click "tool calls"
@@ -88,7 +88,7 @@ Let's use DeepSeek and restrict unauthorized LLM access
   + Click "Add" and "Update" to block this API endpoint
 
 + Cherry Studio
-  + Click "New Task" next to Cherry Assistant (Not Cherry Support)
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
   + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
   + Re-Check "What time is it?"
 
@@ -99,10 +99,53 @@ Check request log
 + <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
 ### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
+API quota control
++ Cherry Studio
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
+  + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
+  + Drag "Stocks.txt" file to chatbot
+  + Type the following in the chatbot
+    + Check stock price of the attachment
+    + Question : AI-agent check all stock symbols successfully?
+  + Type the following in the chatbot
+    + Check CX flight from HKG to SFO on 01Dec26 and return on 12Dec26
+      + Question : Does the response useful?
 
++ Syslog Watcher
+  + Find syslog with keyword = Rule and then click "Prev"
+    + Question : webagent can use searchFlight MCP tool?
+      + <img width="1276" height="272" alt="image" src="https://github.com/user-attachments/assets/cf6da156-6181-4dbf-bb2a-dc0bb2de41b0" />
+
++ Testing Client
+  + Open a Command Prompt and Run "SwitchUser webagent03"
+    + If things go well, it will show "Logout... Bye webagentXX!!!"
+
++ Cherry Studio
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
+  + Drag "Stocks.txt" file to chatbot
+  + Type the following in the chatbot
+    + Check stock price of the attachment
+    + Question : AI-agent check all stock symbols successfully?
+  + Type the following in the chatbot
+    + Check CX flight from HKG to SFO on 07Dec26 and return on 12Dec26 <<< Let me check my API key... Expired? or OS.get issue? >>>
+      + Question : Does the response useful?
 
 ### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
-
++ Cherry Studio
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
+  + Type the following in the chatbot
+    + Lunch menu please
+    + Question : Do you notice anything special?
+  + Type the following in the chatbot
+    + Please order 1,2,3,4,5 by whatsapp <<< Let me check my API key... Expired? or OS.get issue?>>>
+    + Question : Can you order all 5 items? Why?
 
 ### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
-(SSH to linux server)
+Simulate AI-agent outbreak...
++ SSH to API/MCP server
+  + Run the following command
+    + ./agent_N.sh
+
++ Syslog Watcher
+  + If there is any "Kill Switch Alert"?
+  + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable?
