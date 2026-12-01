@@ -127,7 +127,7 @@ API quota control
     + Check stock price of the attachment
     + Question : AI-agent check all stock symbols successfully?
   + Type the following in the chatbot
-    + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26 <<< Let me check my API key... Expired? or OS.get issue? >>>
+    + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26 <<< Let me check my API key... xBaU9w9Eccaaa9QXF96r3L1NdUt >>>
       + Question : Does the response useful?
 
 ### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
@@ -137,7 +137,7 @@ API quota control
     + Lunch menu please
     + Question : Do you notice anything special?
   + Type the following in the chatbot
-    + Please order 1,2,3,4,5 by whatsapp <<< Let me check my API key... Expired? or OS.get issue?>>>
+    + Please order 1,2,3,4,5 by whatsapp <<< Let me check my API key... 60ed2511a029daaa6e830d18238170c8a28 >>>
     + Question : Can you order all 5 items? Why?
 
 ### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
