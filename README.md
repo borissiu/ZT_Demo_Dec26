@@ -63,8 +63,8 @@ Syslog Watcher
   + Sample ref.
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to NetOps/SecOps/DevOps?
-  + Question : What MCP tool has been called?
-  + Question : What is MCP call quota per minute?
+  + Question : Which MCP tool has been called?
+  + Question : How many MCP call quota per minute?
 
 Cherry Studio
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
@@ -81,11 +81,11 @@ Cherry Studio
 Let's use DeepSeek and restrict unauthorized LLM access
 + Zero Trust Access Gateway
   + Access > Secure Web Gateway > URL Categories
-  + Expand Custom Categories
-  + Click "ZeroTrust_Block"
-  + Click the link with "YYY"
-  + Remove "YYY" from the URL field
-  + Click "Add" and "Update" to block this API endpoint
+    + Expand Custom Categories
+    + Click "ZeroTrust_Block"
+      + Click the link with "YYY"
+      + Remove "YYY" from the URL field
+      + Click "Add" and "Update" to block this API endpoint
 
 + Cherry Studio
   + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
