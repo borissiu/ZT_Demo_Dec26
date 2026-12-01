@@ -145,6 +145,10 @@ Simulate AI-agent outbreak...
 + SSH to API/MCP server
   + Run the following command
     + ./agent_N.sh
+   
+Zero Trust Access Gateway
++ Check Active Session by
+  + Access > Overview > Active Session
 
 + Syslog Watcher
   + If there is any "Kill Switch Alert"?
