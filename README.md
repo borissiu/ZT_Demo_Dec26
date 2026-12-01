@@ -7,12 +7,73 @@ Zero trust application access with F5 uses Identity-Aware Proxy (IAP) to verify 
 ### Extend Zero Trust security to govern AI-agent deployments
 In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/AuthZ to verify user and AI-agent identities before every access request.  In addition, per-request, layer 7 application-layer policy controls can be applied to govern AI-agent requests.  This "never trust, always verify" approach reduces risk and delivers precise, resource-level access control for AI-agent deployment.
 
-### Lab 1 - Authentication & Authorization
+### Lab Components
++ Testing Client
+  + Useful tools
+    + SwitchUser.bat to change AI-agent identity
+    + Cherry Studio as AI-agent
+    + Syslog Watcher
++ BIG-IP Zero Trust Access
+  + Useful functions
+    + Access > Overview > Active Session
+    + Access > Overview > Event logs > URL Request Logs
+    + Access > Profiles/Policies > Access Profiles
+    + Access > Profiles/Policies > Per-Request Policies
+    + Access > Secure Web Gateway > URL Categories
++ API/MCP Server 
+  + Useful tools
+    + agent_N.sh to simulate multiple AI-agent access
 
-### Lab 2 - Per-Request Access Policy and Logging
+### Preparation Works
++ Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"
+  + Check Active Session by
+    + Access > Overview > Active Session
+    + Check if there is any agent name in "User" field
 
-### Lab 3 - Rate limiting AI-agent 
++ Login Client via RDP with "Administrator / oWwC661Vr"
+  + Cherry Studio will be started automatically, please wait around 1 min
+  + Open a Command Prompt and Run "SwitchUser webagent01"
+    + If things go well, it will return an IP
+  + Check Cherry Studio MCP Server connection status
+    + Click "Setting" icon on the lower left corner
+    + Disable and then Re-enable MCP_Server
+    + If things go well, the "Red" dot will become "Green"
+    + Click "Back" on the upper left corner
+    + Check "New Task" next to Cherry Assistant (Not Cherry Support)
+    + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 
-### Lab 4 - 
++ Run "Syslog Watcher" in Client
+  + Click "Last 15 Minutes" tag
+    + If things go well, some syslogs will scroll up every few seconds
 
-### Lab 5 - 
+### Lab 1 - Govern AI Agent Identity (e.g. Who, Role, Permission)
+Zero Trust Access Gateway
++ Re-Check if there is any agent name in "User" field
+  + Check Active Session by
+    + Access > Overview > Active Session
+    + If things go well, you should see "webagent01" in "user" field
+
+Cherry Studio
++ Type the following in the chat bot
+  + What time is it?
+    + Question : Do you notice anything special?
+
+Syslog Watcher
++ Find syslog with keyword = Rule and then click "Next" or "Prev"
+  + Sample ref.
+    + <img width="1270" height="307" alt="image" src="https://github.com/user-attachments/assets/cf16523d-30d8-4bc8-82f2-6b52c8fecf2c" />
+  + Question : webagent01 belongs to NetOps/SecOps/DevOps?
+  + Question : What MCP tool has been called?
+  + Question : What is MCP call quota per minute?
+
+### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
+
+
+### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
+
+
+### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
+
+
+### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
+(SSH to linux server)
