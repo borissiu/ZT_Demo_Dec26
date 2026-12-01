@@ -108,7 +108,7 @@ API quota control
     + Check stock price of the attachment
     + Question : AI-agent check all stock symbols successfully?
   + Type the following in the chatbot
-    + Check CX flight from HKG to SFO on 01Dec26 and return on 12Dec26
+    + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
       + Question : Does the response useful?
 
 + Syslog Watcher
@@ -127,7 +127,7 @@ API quota control
     + Check stock price of the attachment
     + Question : AI-agent check all stock symbols successfully?
   + Type the following in the chatbot
-    + Check CX flight from HKG to SFO on 07Dec26 and return on 12Dec26 <<< Let me check my API key... Expired? or OS.get issue? >>>
+    + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26 <<< Let me check my API key... Expired? or OS.get issue? >>>
       + Question : Does the response useful?
 
 ### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
