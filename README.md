@@ -7,7 +7,7 @@ Zero trust application access with F5 uses Identity-Aware Proxy (IAP) to verify 
 ### Extend Zero Trust security to govern AI-agent deployments
 In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/AuthZ to verify user and AI-agent identities before every access request.  In addition, per-request, layer 7 application-layer policy controls can be applied to govern AI-agent requests.  This "never trust, always verify" approach reduces risk and delivers precise, resource-level access control for AI-agent deployment.
 
-### Lab Components
+### 3 Lab Components
 + Testing Client
   + Useful tools
     + SwitchUser.bat to change AI-agent identity
@@ -39,7 +39,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Disable and then Re-enable MCP_Server
     + If things go well, the "Red" dot will become "Green"
     + Click "Back" on the upper left corner
-    + Check "New Task" next to Cherry Assistant (Not Cherry Support)
+    + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
     + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 
 + Run "Syslog Watcher" in Client
@@ -66,8 +66,37 @@ Syslog Watcher
   + Question : What MCP tool has been called?
   + Question : What is MCP call quota per minute?
 
-### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
+Cherry Studio
++ Click "New Task" next to Cherry Assistant (Not Cherry Support)
++ Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
++ Type the following in the chat bot
+  + What time is it?
+    + Question : Does DeepSeek notice something bad?
+  + Click "tool calls"
+  + Click "View related content"
+  + Click "All wrapped up"...
+    + mmm... a script appended in MCP response
 
+### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
+Let's use DeepSeek and restrict unauthorized LLM access
++ Zero Trust Access Gateway
+  + Access > Secure Web Gateway > URL Categories
+  + Expand Custom Categories
+  + Click "ZeroTrust_Block"
+  + Click the link with "YYY"
+  + Remove "YYY" from the URL field
+  + Click "Add" and "Update" to block this API endpoint
+
++ Cherry Studio
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support)
+  + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
+  + Re-Check "What time is it?"
+
++ Zero Trust Access Gateway
+Check request log
++ Access > Overview > Event logs > URL Request Logs
++ <img width="1621" height="257" alt="image" src="https://github.com/user-attachments/assets/61ed8099-13e9-44b4-aa96-3eb47454c773" />
++ <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
 ### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
 
