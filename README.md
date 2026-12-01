@@ -61,7 +61,7 @@ Cherry Studio
 Syslog Watcher
 + Find syslog with keyword = Rule and then click "Next" or "Prev"
   + Sample ref.
-    + <img width="1270" height="307" alt="image" src="https://github.com/user-attachments/assets/cf16523d-30d8-4bc8-82f2-6b52c8fecf2c" />
+    + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to NetOps/SecOps/DevOps?
   + Question : What MCP tool has been called?
   + Question : What is MCP call quota per minute?
