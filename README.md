@@ -28,6 +28,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 **API/MCP Server**
 + Useful tools
   + agent_N.sh to simulate multiple AI-agent access
+___
 
 ### < Preparation Works >>>
 **WebShell to API_MCP_Server**
@@ -65,12 +66,14 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Click "Last 15 Minutes" tag
     + If things go well, some syslogs will pop up every few seconds
 
+___
 ### <<< API call may fail due to limited quota. We have 40+ candidates today...>>>
 + Whatsapp Trial balance : $15 [Check balance](https://console.twilio.com/)
   + this may affect food ordering... 
 + SearchAPI credits : 62 [Check balance](https://www.searchapi.io/)
   + this may affect flight schedule searching...
 
+___
 ### <<< Lab 1 - Govern AI Agent Identity >>>
 #### Digital Staff Identity (e.g. Who, Role, Permission)
 **Zero Trust Access Gateway**
