@@ -25,7 +25,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Access > Profiles/Policies > Per-Request Policies
   + Access > Secure Web Gateway > URL Categories
 
-**API/MCP Server**
+**API_MCP Server**
 + Useful tools
   + agent_N.sh to simulate multiple AI-agent access
 ___
