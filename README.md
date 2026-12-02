@@ -208,3 +208,5 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Set Refresh to "Every 2s"
 + Check if there is any "Kill Switch Alert"?
   + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
+    + <img width="1725" height="453" alt="image" src="https://github.com/user-attachments/assets/7095065b-0ae8-4a95-a6ea-3937f1f1ccec" />
+ 
