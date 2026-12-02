@@ -34,6 +34,10 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Change user by running the following command
   + su - ubuntu
 + Run the following commands to patch outdated account_id & token
++ ```
+  ss
+  aa
+  ```
   + cd ZT_MCP
   + sed -i 's/6e06a/6e06/' server_mcp_120_205.py
   + sed -i 's/os.environ.get("SEARCH_TOKEN")/"axBaU9w9Ecc9QXF96r3L1NdUt"/' server_mcp_120_205.py
