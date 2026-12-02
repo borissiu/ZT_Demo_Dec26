@@ -26,7 +26,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Useful tools
   + agent_N.sh to simulate multiple AI-agent access
 
-### Preparation Works
+### <<< Preparation Works >>>
 **WebShell to API_MCP_Server**
 + su - ubuntu
 + sudo systemctl stop zt_mcp.service
@@ -58,7 +58,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Click "Last 15 Minutes" tag
     + If things go well, some syslogs will pop up every few seconds
 
-### Lab 1 - Govern AI Agent Identity
+### <<< Lab 1 - Govern AI Agent Identity >>>
 #### Digital Staff Identity (e.g. Who, Role, Permission)
 **Zero Trust Access Gateway**
 + Check agent name in the "User" field
@@ -94,7 +94,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Question : Suspicious or malicious?
     + Question : Try decode it...
 
-### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
+### <<< Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access) >>>
 #### Let's use DeepSeek and restrict unauthorized LLM access
 **Zero Trust Access Gateway**
 + Access > Secure Web Gateway > URL Categories
@@ -118,7 +118,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + <img width="1621" height="257" alt="image" src="https://github.com/user-attachments/assets/61ed8099-13e9-44b4-aa96-3eb47454c773" />
   + <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
-### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
+### <<< Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call) >>>
 #### API quota control
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
@@ -151,7 +151,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26 <<< Let me check API key... xBaU9w9Eccaaa9QXF96r3L1NdUt >>>
     + Question : Does the response useful?
 
-### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
+### <<< Lab 4 - Detect Resource Poisoning (e.g. API schema validation) >>>
 #### API Schema Check
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
@@ -164,7 +164,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Question : Can you order all 5 items? Why?
   + Question : Can it help to check Invoice number or else?
 
-### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
+### <<< Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity) >>>
 #### Simulate AI-agent outbreak...
 **SSH to API/MCP server**
 + Are you sure you want to continue connecting (yes/no/[fingerprint])?
