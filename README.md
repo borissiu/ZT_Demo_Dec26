@@ -200,7 +200,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 **Zero Trust Access Gateway**
 + Check Active Session by
   + Access > Overview > Active Session
-+ Check Active Session a few times or turn on "Auto Refresh"
++ Check Active Session a few times or set "Auto Refresh to 10 seconds"
   + Question : How many Active Session in total?
   + Question : Same identity from same IP or different IP?
 
