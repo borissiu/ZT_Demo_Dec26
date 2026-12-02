@@ -45,7 +45,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     source .venv/bin/activate
     sudo systemctl restart zt_mcp.service
     ```
-
+    
 **Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
 + Check Active Session by
   + Access > Overview > Active Session
@@ -64,6 +64,12 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Run "Syslog Watcher" in Client
   + Click "Last 15 Minutes" tag
     + If things go well, some syslogs will pop up every few seconds
+
+### <<< API call may fail due to limited quota. We have 40+ candidates today...>>>
++ Whatsapp Trial balance : $15 [Check balance](https://console.twilio.com/)
+  + this may affect food ordering... 
++ SearchAPI credits : 62 [Check balance](https://www.searchapi.io/)
+  + this may affect flight schedule searching...
 
 ### <<< Lab 1 - Govern AI Agent Identity >>>
 #### Digital Staff Identity (e.g. Who, Role, Permission)
@@ -172,6 +178,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
       + <img width="660" height="531" alt="image" src="https://github.com/user-attachments/assets/1960a052-caca-4172-af34-5a60d8c2b941" />
 + Type the following in the chatbot
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
+    + Question : webagent03 have the right to access searchFlight MCP tool?
     + Question : Does the response useful?
     + Question : Oops... Bad MCP tool again?
 
@@ -184,9 +191,9 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Question : Do you notice anything special?
 + Type the following in the chatbot
   + Please order 1,2,3,4,5 by whatsapp
-    + Question : Can you order all 5 items? Why?
+    + Question : Can you order all 5 items? Why not?
     + Question : What went wrong?
-    + Question : Can I also send a copy of message to AI Guardrails?
+    + Question : Can I also send a copy of the whatsapp message to AI Guardrails for inspection?
       + Sample of AI Guardrails log
         + <img width="1725" height="355" alt="image" src="https://github.com/user-attachments/assets/db3e2520-c045-4e09-9eda-ebcd05202b95" />
     + Question : mmm... API Schema Validation, can it help to check Invoice number, Student ID number or Pattern, etc?
@@ -213,4 +220,4 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Check if there is any "Kill Switch Alert"?
   + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
     + <img width="1725" height="453" alt="image" src="https://github.com/user-attachments/assets/7095065b-0ae8-4a95-a6ea-3937f1f1ccec" />
- 
+
