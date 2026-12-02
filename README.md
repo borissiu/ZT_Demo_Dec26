@@ -47,7 +47,8 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Click "Last 15 Minutes" tag
     + If things go well, some syslogs will pop up every few seconds
 
-### Lab 1 - Govern AI Agent Identity (e.g. Who, Role, Permission)
+### Lab 1 - Govern AI Agent Identity
+#### Digital Staff Identity (e.g. Who, Role, Permission)
 Zero Trust Access Gateway
 + Check agent name in the "User" field
   + Check Active Session by
@@ -83,7 +84,7 @@ Cherry Studio
     + Question : Try decode it...
 
 ### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
-Let's use DeepSeek and restrict unauthorized LLM access
+#### Let's use DeepSeek and restrict unauthorized LLM access
 Zero Trust Access Gateway
 + Access > Secure Web Gateway > URL Categories
   + Expand Custom Categories
@@ -107,7 +108,7 @@ Zero Trust Access Gateway
   + <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
 ### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
-API quota control
+#### API quota control
 Cherry Studio
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
@@ -140,7 +141,7 @@ Cherry Studio
     + Question : Does the response useful?
 
 ### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
-API Schema Check
+#### API Schema Check
 Cherry Studio
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
@@ -153,7 +154,7 @@ Cherry Studio
   + Question : Can it help to check Invoice number or else?
 
 ### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
-Simulate AI-agent outbreak...
+#### Simulate AI-agent outbreak...
 SSH to API/MCP server
 + Run the following command
   + ./agent_N.sh
