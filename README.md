@@ -115,7 +115,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Question : Anything appended in MCP response?
     + Question : Suspicious or malicious?
     + Question : Try decode it...
-      + [Open the links below in NEW tab](https://www.base64decode.org/)
+      + [Open this link for decoding in a NEW tab](https://www.base64decode.org/)
 
 ### <<< Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access) >>>
 #### Let's use DeepSeek and restrict unauthorized LLM access
