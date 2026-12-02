@@ -169,5 +169,5 @@ Zero Trust Access Gateway
   + Question : Same identity?
 
 Syslog Watcher
-+ If there is any "Kill Switch Alert"?
++ Check if there is any "Kill Switch Alert"?
   + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
