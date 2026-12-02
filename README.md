@@ -44,7 +44,6 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     sed -i 's/os.environ.get("CALYPSOAI_TOKEN")/"aMDFhMjI0NjQtNTg4My03MDk3LWE4NDEtMjI1YmEwNGFmYjM2\/Ir6JEwdqzC1N3CDN6w7Luwef5sWyiHxAwmwoOlGw9AKkA8mSkvCgHJtQCdV2GmXJbk61XGydce6Stdwad8w"/' server_mcp_120_205.py
     source .venv/bin/activate
     sudo systemctl restart zt_mcp.service
-    journalctl -u zt_mcp.service -f
     ```
 
 **Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
