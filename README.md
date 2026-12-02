@@ -84,6 +84,8 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to which Group (NetOps/SecOps/DevOps)?
     + FYI, Control Policy can be set on User/Agent level and/or Group level
+    + Sample of Per-Request Policy
+      + <img width="731" height="615" alt="image" src="https://github.com/user-attachments/assets/4da9ac3f-666d-4bc8-b1b0-b736285b50eb" />
   + Question : Which MCP tool has been called?
     + FYI, MCP Tool Poisoning is one of the TOP 3 Risks
   + Question : How many MCP call quota per minute?
