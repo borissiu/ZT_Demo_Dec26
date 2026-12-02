@@ -27,7 +27,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + agent_N.sh to simulate multiple AI-agent access
 
 ### Preparation Works
-WebShell to API_MCP_Server
+**WebShell to API_MCP_Server**
 + su - ubuntu
 + sudo systemctl stop zt_mcp.service
 + cd ZT_MCP
@@ -36,12 +36,12 @@ WebShell to API_MCP_Server
   + fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
-Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"
+**Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
 + Check Active Session by
   + Access > Overview > Active Session
   + Check if there is any agent name in the "User" field
 
-Login Client via RDP with "Administrator / oWwC661Vr"
+**Login Client via RDP with "Administrator / oWwC661Vr"**
 + Cherry Studio will be started automatically, please wait around 1 min
 + Open a Command Prompt and Run "SwitchUser webagent01"
   + If things go well, it will return an IP
@@ -60,19 +60,19 @@ Login Client via RDP with "Administrator / oWwC661Vr"
 
 ### Lab 1 - Govern AI Agent Identity
 #### Digital Staff Identity (e.g. Who, Role, Permission)
-Zero Trust Access Gateway
+**Zero Trust Access Gateway**
 + Check agent name in the "User" field
   + Check Active Session by
     + Access > Overview > Active Session
       + If things go well, you should see "webagent01" in the "user" field
 
-Cherry Studio
+**Cherry Studio**
 + Check if "Qwen3.5 27B" is selected for testing
 + Type the following in the chatbot
   + What time is it?
     + Question : Do you notice anything special?
 
-Syslog Watcher
+**Syslog Watcher**
 + Find syslog by setting keyword = "Rule" and then click "Next" or "Prev"
   + Sample ref. of "Find" setting
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
@@ -80,7 +80,7 @@ Syslog Watcher
   + Question : Which MCP tool has been called?
   + Question : How many MCP call quota per minute?
 
-Cherry Studio
+**Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
@@ -96,7 +96,7 @@ Cherry Studio
 
 ### Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access)
 #### Let's use DeepSeek and restrict unauthorized LLM access
-Zero Trust Access Gateway
+**Zero Trust Access Gateway**
 + Access > Secure Web Gateway > URL Categories
   + Expand Custom Categories
   + Click "ZeroTrust_Block"
@@ -104,14 +104,14 @@ Zero Trust Access Gateway
     + Remove "YYY" from the URL field
     + Click "Add" and "Update" to block this API endpoint
 
-Cherry Studio
+**Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
 + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 + Re-Check "What time is it?"
 + Check request log in Zero Trust Access Gateway 
 
-Zero Trust Access Gateway
+**Zero Trust Access Gateway**
 + Check request log
 + Access > Overview > Event logs > URL Request Logs
 + Question : If there is any "Blocked" request?
@@ -120,7 +120,7 @@ Zero Trust Access Gateway
 
 ### Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call)
 #### API quota control
-Cherry Studio
+**Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
@@ -132,16 +132,16 @@ Cherry Studio
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
     + Question : Does the response useful?
 
-Syslog Watcher
+**Syslog Watcher**
 + Find syslog by setting keyword = "Rule" and then click "Prev"
   + Question : webagent can use searchFlight MCP tool?
     + <img width="1276" height="272" alt="image" src="https://github.com/user-attachments/assets/cf6da156-6181-4dbf-bb2a-dc0bb2de41b0" />
 
-Testing Client
+**Testing Client**
 + Open a Command Prompt and Run "SwitchUser webagent03"
   + If things go well, it will shows "Logout... Bye webagent01!!!"
 
-Cherry Studio
+**Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) <<< Always do this, otherwise, you may get cached response.
 + Drag "Stocks.txt" file to chatbot
 + Type the following in the chatbot
@@ -153,7 +153,7 @@ Cherry Studio
 
 ### Lab 4 - Detect Resource Poisoning (e.g. API schema validation)
 #### API Schema Check
-Cherry Studio
+**Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + <<< Always do this, otherwise, you may get cached result. >>>
 + Type the following in the chatbot
@@ -166,19 +166,19 @@ Cherry Studio
 
 ### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
 #### Simulate AI-agent outbreak...
-SSH to API/MCP server
+**SSH to API/MCP server**
 + Are you sure you want to continue connecting (yes/no/[fingerprint])?
   + yes
 + Run the following command
   + ./agent_N.sh
    
-Zero Trust Access Gateway
+**Zero Trust Access Gateway**
 + Check Active Session by
   + Access > Overview > Active Session
 + Check Active Session a few times
   + Question : How many Active Session in total?
   + Question : Same identity?
 
-Syslog Watcher
+**Syslog Watcher**
 + Check if there is any "Kill Switch Alert"?
   + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
