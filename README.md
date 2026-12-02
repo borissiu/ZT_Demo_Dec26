@@ -186,9 +186,9 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
       + Sample of AI Guardrails log
         + <img width="1725" height="355" alt="image" src="https://github.com/user-attachments/assets/db3e2520-c045-4e09-9eda-ebcd05202b95" />
     + Question : mmm... API Schema Validation, can it help to check Invoice number, Student ID number or Pattern, etc?
-    + Sample config. for parse API JSON response
-      + Support native JSON_RESPONSE parsing
-        + <img width="1453" height="556" alt="image" src="https://github.com/user-attachments/assets/6db1ec66-0431-4e7d-86a2-abe430b792da" />
+      + Sample config. for parse API JSON response
+        + Support native JSON_RESPONSE parsing
+          + <img width="1453" height="556" alt="image" src="https://github.com/user-attachments/assets/6db1ec66-0431-4e7d-86a2-abe430b792da" />
 
 ### <<< Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity) >>>
 #### Simulate AI-agent outbreak...
