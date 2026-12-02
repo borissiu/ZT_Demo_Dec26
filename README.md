@@ -29,8 +29,9 @@ WebShell to API_MCP_Server
 + su - ubuntu
 + sudo systemctl stop zt_mcp.service
 + cd ZT_MCP
-+ source .venv/bin/activate
-+ fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
+  + account_sid = 'ACf1113caa5f4474d648a4d7895acb6e06' <<< Remove "a"
+  + source .venv/bin/activate
+  + fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
 Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"
