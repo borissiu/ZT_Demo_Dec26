@@ -162,10 +162,10 @@ SSH to API/MCP server
 Zero Trust Access Gateway
 + Check Active Session by
   + Access > Overview > Active Session
-+ Check a few times
++ Check Active Session a few times
   + Question : How many Active Session in total?
   + Question : Same identity?
 
 Syslog Watcher
 + If there is any "Kill Switch Alert"?
-+ Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
+  + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
