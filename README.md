@@ -37,8 +37,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + sed -i 's/os.environ.get("WHATSAPP_TOKEN")/"a60ed2511a029d6e830d18238170c8a28"/' server_mcp_120_205.py
   + sed -i 's/os.environ.get("CALYPSOAI_TOKEN")/"aMDFhMjI0NjQtNTg4My03MDk3LWE4NDEtMjI1YmEwNGFmYjM2\/Ir6JEwdqzC1N3CDN6w7Luwef5sWyiHxAwmwoOlGw9AKkA8mSkvCgHJtQCdV2GmXJbk61XGydce6Stdwad8w"/' server_mcp_120_205.py
   + source .venv/bin/activate
-+ sudo systemctl restart zt_mcp.service
-+ Please keep this session and do NOT close it.
+  + sudo systemctl restart zt_mcp.service
 
 **Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
 + Check Active Session by
@@ -54,8 +53,6 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Disable and then Re-enable MCP_Server
     + If things go well, the "Red" dot will becomes "Green"
   + Click "Back" on the upper left corner
-  + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
-  + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 
 + Run "Syslog Watcher" in Client
   + Click "Last 15 Minutes" tag
@@ -70,25 +67,29 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
       + If things go well, you should see "webagent01" in the "user" field
 
 **Cherry Studio**
-+ Check if "Qwen3.5 27B" is selected for testing
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
++ Click the "DeepSeek" icon and change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 + Type the following in the chatbot
   + What time is it?
     + Question : Do you notice anything special?
   + What LLM is it?
   + When Qwen 3.5 (27B parameters) release?
-    + Question : mmm... trained in 2024, How the LLM know the current time?
+    + Question : mmm... How the LLM know the current time?
 
 **Syslog Watcher**
 + Set Refresh to "Auto: OFF"
-+ Find syslog by setting keyword = "Rule" and then click "Next" or "Prev"
++ Click "Refresh"
++ Find syslog by setting keyword = "Rule" and then click "Prev"
   + Sample ref. of "Find" setting
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to which Group (NetOps/SecOps/DevOps)?
-    + Control Policy can be set on User/Agent level and/or Group level
+    + FYI, Control Policy can be set on User/Agent level and/or Group level
   + Question : Which MCP tool has been called?
+    + FYI, MCP Tool Poisoning is one of the TOP 3 Risks
   + Question : How many MCP call quota per minute?
+    + FYI, mmm... Let's try MCP call quota control per Group next time. 
 
-+ AI Risk - Open the links below in NEW tab
++ AI Risks - Open the links below in NEW tab
   + [LLM Top 10 Risks 2025](https://genai.owasp.org/llm-top-10/)
   + [MCP Top 10 Risks 2025](https://owasp.org/projects/mcp-top-10?tab=top10)
   + [API Top 10 Risks 2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/)
@@ -105,6 +106,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Question : Anything appended in MCP response?
     + Question : Suspicious or malicious?
     + Question : Try decode it...
+      + [Open the links below in NEW tab](https://www.base64decode.org/)
 
 ### <<< Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access) >>>
 #### Let's use DeepSeek and restrict unauthorized LLM access
@@ -120,7 +122,6 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 + Re-Check "What time is it?"
-+ Check request log in Zero Trust Access Gateway 
 
 **Zero Trust Access Gateway**
 + Check request log
@@ -129,20 +130,21 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + <img width="1621" height="257" alt="image" src="https://github.com/user-attachments/assets/61ed8099-13e9-44b4-aa96-3eb47454c773" />
   + <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
-### <<< Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call) >>>
-#### API quota control
+### <<< Lab 3 - API / MCP Tool Control >>>
+#### API quota control and Block unauthorized MCP tool call
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
 + Drag "Stocks.txt" file to chatbot
 + Type the following in the chatbot
   + Check stock price of the attachment
-  + Question : AI-agent check all stock symbols successfully?
+    + Question : AI-agent check all stock symbols successfully?
 + Type the following in the chatbot
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
     + Question : Does the response useful?
 
 **Syslog Watcher**
++ Click "Refresh"
 + Find syslog by setting keyword = "Rule" and then click "Prev"
   + Question : webagent can use searchFlight MCP tool?
     + <img width="1276" height="272" alt="image" src="https://github.com/user-attachments/assets/cf6da156-6181-4dbf-bb2a-dc0bb2de41b0" />
@@ -156,13 +158,14 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Drag "Stocks.txt" file to chatbot
 + Type the following in the chatbot
   + Check stock price of the attachment
-  + Question : AI-agent check all stock symbols successfully?
+    + Question : AI-agent check all stock symbols successfully?
 + Type the following in the chatbot
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
     + Question : Does the response useful?
+    + Question : Oops... Bad MCP tool again?
 
-### <<< Lab 4 - Detect Resource Poisoning (e.g.  schema validation) >>>
-#### API Schema Check
+### <<< Lab 4 - Detect Resource Poisoning >>>
+#### API Schema Validation
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Type the following in the chatbot
@@ -171,22 +174,24 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Type the following in the chatbot
   + Please order 1,2,3,4,5 by whatsapp
     + Question : Can you order all 5 items? Why?
-    + Question : Can it help to check Invoice number or else?
+    + Question : What went wrong?
+    + Question : mmm... API Schema Validation, can it help to check Invoice number, Student ID number or Pattern, etc?
 
 ### <<< Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity) >>>
 #### Simulate AI-agent outbreak...
 **WebShell to API_MCP_Server**
-+ Run the following command
++ Run the following commands
   + cd /home/ubuntu/
   + ./agent_N.sh
    
 **Zero Trust Access Gateway**
 + Check Active Session by
   + Access > Overview > Active Session
-+ Check Active Session a few times
++ Check Active Session a few times or turn on "Auto Refresh"
   + Question : How many Active Session in total?
-  + Question : Same identity?
+  + Question : Same identity from same IP or different IP?
 
 **Syslog Watcher**
++ Set Refresh to "Every 2s"
 + Check if there is any "Kill Switch Alert"?
   + Question : Do you prefer Human-in-the-loop (HITL) or Auto-Disable to prevent any form of outbreak?
