@@ -29,11 +29,12 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 ### <<< Preparation Works >>>
 **WebShell to API_MCP_Server**
 + su - ubuntu
-+ sudo systemctl stop zt_mcp.service
 + cd ZT_MCP
-  + account_sid = 'ACf1113caa5f4474d648a4d7895acb6e06' <<< Remove "a"
+  + sed -i 's/6e06a/6e06/' server_mcp_120_205.py
+  + sed -i 's/os.environ.get("SEARCH_TOKEN")/"xBaU9w9Ecc9QXF96r3L1NdUt"/' server_mcp_120_205.py
   + source .venv/bin/activate
-  + fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
++ sudo systemctl restart zt_mcp.service
+###+ fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
 **Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
@@ -71,14 +72,22 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Type the following in the chatbot
   + What time is it?
     + Question : Do you notice anything special?
+  + What LLM is it?
+  + When Qwen 3.5 (27B parameters) release?
+    + Question : mmm... trained in 2024, How the LLM know the current time?
 
 **Syslog Watcher**
++ Set Refresh to "Auto: OFF"
 + Find syslog by setting keyword = "Rule" and then click "Next" or "Prev"
   + Sample ref. of "Find" setting
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to which Group (NetOps/SecOps/DevOps)?
+    + Control Policy can be set on User/Agent level and/or Group level
   + Question : Which MCP tool has been called?
   + Question : How many MCP call quota per minute?
+
++ Open the link below in another tab
+  + [https://genai.owasp.org/llm-top-10/]https://genai.owasp.org/llm-top-10/
 
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
