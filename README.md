@@ -126,6 +126,7 @@ ___
     + Question : Try decode it...
       + [Open this link for decoding in a NEW tab](https://www.base64decode.org/)
 
+___
 ### <<< Lab 2 - Centralize Control of Resources Access (e.g. Restricted LLM access) >>>
 #### Let's use DeepSeek and restrict unauthorized LLM access
 **Zero Trust Access Gateway**
@@ -148,6 +149,7 @@ ___
   + <img width="1621" height="257" alt="image" src="https://github.com/user-attachments/assets/61ed8099-13e9-44b4-aa96-3eb47454c773" />
   + <img width="935" height="353" alt="image" src="https://github.com/user-attachments/assets/7143aecd-c6c9-42b0-84ea-5feb0fe6d15f" />
 
+___
 ### <<< Lab 3 - API / MCP Tool Control >>>
 #### API quota control and Block unauthorized MCP tool call
 **Cherry Studio**
@@ -185,6 +187,7 @@ ___
     + Question : Does the response useful?
     + Question : Oops... Bad MCP tool again?
 
+___
 ### <<< Lab 4 - Detect Resource Poisoning >>>
 #### API Schema Validation
 **Cherry Studio**
@@ -204,6 +207,7 @@ ___
         + Support native JSON_RESPONSE parsing
           + <img width="1453" height="556" alt="image" src="https://github.com/user-attachments/assets/6db1ec66-0431-4e7d-86a2-abe430b792da" />
 
+___
 ### <<< Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity) >>>
 #### Simulate AI-agent outbreak...
 **WebShell to API_MCP_Server**
