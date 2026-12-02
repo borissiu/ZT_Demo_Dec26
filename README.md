@@ -34,6 +34,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + sed -i 's/os.environ.get("SEARCH_TOKEN")/"xBaU9w9Ecc9QXF96r3L1NdUt"/' server_mcp_120_205.py
   + source .venv/bin/activate
 + sudo systemctl restart zt_mcp.service
+
 ###+ fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
@@ -86,12 +87,13 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Question : Which MCP tool has been called?
   + Question : How many MCP call quota per minute?
 
-+ Open the link below in another tab
-  + [https://genai.owasp.org/llm-top-10/]https://genai.owasp.org/llm-top-10/
++ AI Risk - Open the links below in NEW tab
+  + [LLM Top 10 Risks 2025](https://genai.owasp.org/llm-top-10/)
+  + [MCP Top 10 Risks 2025](https://owasp.org/projects/mcp-top-10?tab=top10)
+  + [API Top 10 Risks 2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/)
 
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support)
-  + <<< Always do this, otherwise, you may get cached result. >>>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
 + Type the following in the chatbot
   + What time is it?
