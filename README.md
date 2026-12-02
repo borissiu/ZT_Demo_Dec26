@@ -25,10 +25,11 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + agent_N.sh to simulate multiple AI-agent access
 
 ### Preparation Works
-SSH to API_MCP_Server
+WebShell to API_MCP_Server
++ su - ubuntu
 + sudo systemctl stop zt_mcp.service
 + cd ZT_MCP
-+ source .venv/bin/activiate
++ source .venv/bin/activate
 + fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
