@@ -164,7 +164,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Type the following in the chatbot
   + Check stock price of the attachment
     + Question : AI-agent check all stock symbols successfully?
-    + Question : How to check the quota setting?
+    + Question : How to change the quota setting?
       + <img width="660" height="531" alt="image" src="https://github.com/user-attachments/assets/cf8d0b64-e1de-4931-b808-6d0f3a1703be" />
 + Type the following in the chatbot
   + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
