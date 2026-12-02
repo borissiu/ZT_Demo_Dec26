@@ -182,6 +182,9 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Please order 1,2,3,4,5 by whatsapp
     + Question : Can you order all 5 items? Why?
     + Question : What went wrong?
+    + Question : Can I also send a copy of message to AI Guardrails?
+      + Sample of AI Guardrails log
+        + <img width="1725" height="355" alt="image" src="https://github.com/user-attachments/assets/db3e2520-c045-4e09-9eda-ebcd05202b95" />
     + Question : mmm... API Schema Validation, can it help to check Invoice number, Student ID number or Pattern, etc?
     + Sample config. for parse API JSON response
       + Support native JSON_RESPONSE parsing
