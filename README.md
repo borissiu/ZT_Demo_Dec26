@@ -8,21 +8,23 @@ Zero Trust Access (ZTA) with F5 uses Identity-Aware Proxy (IAP) to verify user a
 In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/AuthZ to verify user and AI-agent identities before every access request.  In addition, per-request, layer 7 application-layer policy controls can be applied to govern AI-agent requests.  This "never trust, always verify" approach reduces risk and delivers precise, resource-level access control for AI-agent deployment.
 
 ### 3 Lab Components
-+ Testing Client
-  + Useful tools
-    + SwitchUser.bat to change AI-agent identity
-    + Cherry Studio as AI-agent
-    + Syslog Watcher
-+ BIG-IP Zero Trust Access
-  + Useful functions
-    + Access > Overview > Active Session
-    + Access > Overview > Event logs > URL Request Logs
-    + Access > Profiles/Policies > Access Profiles
-    + Access > Profiles/Policies > Per-Request Policies
-    + Access > Secure Web Gateway > URL Categories
-+ API/MCP Server 
-  + Useful tools
-    + agent_N.sh to simulate multiple AI-agent access
+**Testing Client**
++ Useful tools
+  + SwitchUser.bat to change AI-agent identity
+  + Cherry Studio as AI-agent
+  + Syslog Watcher
+
+**BIG-IP Zero Trust Access**
++ Useful functions
+  + Access > Overview > Active Session
+  + Access > Overview > Event logs > URL Request Logs
+  + Access > Profiles/Policies > Access Profiles
+  + Access > Profiles/Policies > Per-Request Policies
+  + Access > Secure Web Gateway > URL Categories
+
+**API/MCP Server**
++ Useful tools
+  + agent_N.sh to simulate multiple AI-agent access
 
 ### Preparation Works
 WebShell to API_MCP_Server
