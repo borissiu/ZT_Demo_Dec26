@@ -26,7 +26,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 + Useful tools
   + agent_N.sh to simulate multiple AI-agent access
 
-### <<< Preparation Works >>>
+### < Preparation Works >>>
 **WebShell to API_MCP_Server**
 + su - ubuntu
 + cd ZT_MCP
@@ -52,8 +52,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Disable and then Re-enable MCP_Server
     + If things go well, the "Red" dot will becomes "Green"
   + Click "Back" on the upper left corner
-  + Click "New Task" next to Cherry Assistant (Not Cherry Support)
-    + <<< Always do this, otherwise, you may get cached result. >>>
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
   + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 
 + Run "Syslog Watcher" in Client
@@ -116,8 +115,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + Click "Add" and "Update" to block this API endpoint
 
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support)
-  + <<< Always do this, otherwise, you may get cached result. >>>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 + Re-Check "What time is it?"
 + Check request log in Zero Trust Access Gateway 
@@ -132,8 +130,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 ### <<< Lab 3 - API / MCP Tool Control (e.g. API quota control, Block unauthorized MCP tool call) >>>
 #### API quota control
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support)
-  + <<< Always do this, otherwise, you may get cached result. >>>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
 + Drag "Stocks.txt" file to chatbot
 + Type the following in the chatbot
@@ -165,8 +162,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
 ### <<< Lab 4 - Detect Resource Poisoning (e.g. API schema validation) >>>
 #### API Schema Check
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support)
-  + <<< Always do this, otherwise, you may get cached result. >>>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Type the following in the chatbot
   + Lunch menu please
   + Question : Do you notice anything special?
