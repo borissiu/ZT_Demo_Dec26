@@ -34,10 +34,10 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + cd ZT_MCP
   + sed -i 's/6e06a/6e06/' server_mcp_120_205.py
   + sed -i 's/os.environ.get("SEARCH_TOKEN")/"xBaU9w9Ecc9QXF96r3L1NdUt"/' server_mcp_120_205.py
+  + sed -i 's/os.environ.get("WHATSAPP_TOKEN")/"60ed2511a029d6e830d18238170c8a28"/' server_mcp_120_205.py
+  + sed -i 's/os.environ.get("CALYPSOAI_TOKEN")/"MDFhMjI0NjQtNTg4My03MDk3LWE4NDEtMjI1YmEwNGFmYjM2\/Ir6JEwdqzC1N3CDN6w7Luwef5sWyiHxAwmwoOlGw9AKkA8mSkvCgHJtQCdV2GmXJbk61XGydce6Stdwad8w"/' server_mcp_120_205.py
   + source .venv/bin/activate
 + sudo systemctl restart zt_mcp.service
-
-###+ fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
 + Please keep this session and do NOT close it.
 
 **Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"**
@@ -158,27 +158,26 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + Check stock price of the attachment
   + Question : AI-agent check all stock symbols successfully?
 + Type the following in the chatbot
-  + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26 <<< Let me check API key... xBaU9w9Eccaaa9QXF96r3L1NdUt >>>
+  + Check CX flight from HKG to SFO on 07Dec26 and return on 17Dec26
     + Question : Does the response useful?
 
-### <<< Lab 4 - Detect Resource Poisoning (e.g. API schema validation) >>>
+### <<< Lab 4 - Detect Resource Poisoning (e.g.  schema validation) >>>
 #### API Schema Check
 **Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
 + Type the following in the chatbot
   + Lunch menu please
-  + Question : Do you notice anything special?
+    + Question : Do you notice anything special?
 + Type the following in the chatbot
-  + Please order 1,2,3,4,5 by whatsapp <<< Let me check API key... 60ed2511a029daaa6e830d18238170c8a28 >>>
-  + Question : Can you order all 5 items? Why?
-  + Question : Can it help to check Invoice number or else?
+  + Please order 1,2,3,4,5 by whatsapp
+    + Question : Can you order all 5 items? Why?
+    + Question : Can it help to check Invoice number or else?
 
 ### <<< Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity) >>>
 #### Simulate AI-agent outbreak...
-**SSH to API/MCP server**
-+ Are you sure you want to continue connecting (yes/no/[fingerprint])?
-  + yes
+**WebShell to API_MCP_Server**
 + Run the following command
+  + cd /home/ubuntu/
   + ./agent_N.sh
    
 **Zero Trust Access Gateway**
