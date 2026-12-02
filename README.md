@@ -25,23 +25,30 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
     + agent_N.sh to simulate multiple AI-agent access
 
 ### Preparation Works
-+ Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"
-  + Check Active Session by
-    + Access > Overview > Active Session
-    + Check if there is any agent name in the "User" field
+SSH to API_MCP_Server
++ sudo systemctl stop zt_mcp.service
++ cd ZT_MCP
++ source .venv/bin/activiate
++ fastmcp run server_mcp_120_205.py:mcp --transport http --port 8000 --host=0.0.0.0 --path /mcp &
++ Please keep this session and do NOT close it.
 
-+ Login Client via RDP with "Administrator / oWwC661Vr"
-  + Cherry Studio will be started automatically, please wait around 1 min
-  + Open a Command Prompt and Run "SwitchUser webagent01"
-    + If things go well, it will return an IP
-  + Check Cherry Studio MCP Server connection status
-    + Click "Setting" icon on the lower left corner
-    + Disable and then Re-enable MCP_Server
-      + If things go well, the "Red" dot will becomes "Green"
-    + Click "Back" on the upper left corner
-    + Click "New Task" next to Cherry Assistant (Not Cherry Support)
-      + <<< Always do this, otherwise, you may get cached result. >>>
-    + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
+Login Zero Trust Access Gateway via GUI (TMUI) with "Admin / UDFadmin"
++ Check Active Session by
+  + Access > Overview > Active Session
+  + Check if there is any agent name in the "User" field
+
+Login Client via RDP with "Administrator / oWwC661Vr"
++ Cherry Studio will be started automatically, please wait around 1 min
++ Open a Command Prompt and Run "SwitchUser webagent01"
+  + If things go well, it will return an IP
++ Check Cherry Studio MCP Server connection status
+  + Click "Setting" icon on the lower left corner
+  + Disable and then Re-enable MCP_Server
+    + If things go well, the "Red" dot will becomes "Green"
+  + Click "Back" on the upper left corner
+  + Click "New Task" next to Cherry Assistant (Not Cherry Support)
+    + <<< Always do this, otherwise, you may get cached result. >>>
+  + Change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 
 + Run "Syslog Watcher" in Client
   + Click "Last 15 Minutes" tag
