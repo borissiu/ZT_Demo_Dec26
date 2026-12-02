@@ -156,6 +156,8 @@ Cherry Studio
 ### Lab 5 - Kill Switch Alert (e.g. Multiple agents with same identity)
 #### Simulate AI-agent outbreak...
 SSH to API/MCP server
++ Are you sure you want to continue connecting (yes/no/[fingerprint])?
+  + yes
 + Run the following command
   + ./agent_N.sh
    
