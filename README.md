@@ -32,6 +32,7 @@ ___
 
 ### <<< Preparation Works >>>
 **WebShell to API_MCP_Server**
+**If Copy & Paste doesn't work, please try "Ctrl+Shift+V"**
 + Change user by running the following command
   + ```
     su - ubuntu
@@ -46,10 +47,8 @@ ___
     source .venv/bin/activate
     sudo systemctl restart zt_mcp.service
     ```
-
-**If Copy & Paste doesn't work, please try "Ctrl+Shift+V"**
-
-**Otherwise, please type the following commands (The longest token is different from above!!!)**
+    
+**If Copy & Paste doesn't work, please type the following commands (The longest token is different from above!!!)**
 **WebShell to API_MCP_Server**
   + ```
     su - ubuntu
