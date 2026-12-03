@@ -47,9 +47,9 @@ ___
     sudo systemctl restart zt_mcp.service
     ```
 
-**OMG... If Copy & Paste doesn't work, please type the following.  Please note that the longest command is different from the above!!!**
+**OMG... If Copy & Paste doesn't work, please type the following commands!!!**
 **WebShell to API_MCP_Server**
-+   + ```
+  + ```
     su - ubuntu
     cd ZT_MCP
     sed -i 's/6e06a/6e06/' server_mcp_120_205.py
