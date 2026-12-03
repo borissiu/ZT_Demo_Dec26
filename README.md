@@ -49,7 +49,7 @@ ___
 
 **If Copy & Paste doesn't work, please try "Ctrl+Shift+V"**
 
-**Otherwise, please type the following commands**
+**Otherwise, please type the following commands (The longest token is different from above!!!)**
 **WebShell to API_MCP_Server**
   + ```
     su - ubuntu
