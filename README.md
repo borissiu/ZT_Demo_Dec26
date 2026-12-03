@@ -47,7 +47,7 @@ ___
     sudo systemctl restart zt_mcp.service
     ```
 
-**OMG... If Copy & Paste doesn't work, please type the following.  Please note that the longest command is different from the above!!! **
+**OMG... If Copy & Paste doesn't work, please type the following.  Please note that the longest command is different from the above!!!**
 **WebShell to API_MCP_Server**
 +   + ```
     su - ubuntu
