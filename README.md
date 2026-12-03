@@ -30,7 +30,7 @@ In this lab, we will leverage BIG-IP Zero Trust Access as a gateway for AuthN/Au
   + agent_N.sh to simulate multiple AI-agent access
 ___
 
-### < Preparation Works >>>
+### <<< Preparation Works >>>
 **WebShell to API_MCP_Server**
 + Change user by running the following command
   + ```
@@ -47,7 +47,7 @@ ___
     sudo systemctl restart zt_mcp.service
     ```
 
-**OMG... If Copy & Paste doesn't work, please type the following commands!!!**
+**If Copy & Paste doesn't work, please type the following commands!!!**
 **WebShell to API_MCP_Server**
   + ```
     su - ubuntu
