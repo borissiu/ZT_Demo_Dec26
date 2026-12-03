@@ -83,11 +83,10 @@ ___
 
 ___
 ### <<< API call may fail due to limited quota. We have 40+ candidates today...>>>
-+ Whatsapp Trial balance : $15 [Check balance](https://console.twilio.com/)
-  + this may affect food ordering... 
-+ SearchAPI credits : 62 [Check balance](https://www.searchapi.io/)
++ [Password saved in Client Chrome Browser] SearchAPI credits : 62 [Check balance](https://www.searchapi.io/)
   + this may affect flight schedule searching...
-
++ [Password Required] Whatsapp Trial balance : $15 [Check balance](https://console.twilio.com/)
+  + this may affect food ordering... 
 ___
 ### <<< Lab 1 - Govern AI Agent Identity >>>
 #### Digital Staff Identity (e.g. Who, Role, Permission)
