@@ -88,14 +88,14 @@ ___
     + this may affect food ordering... 
 ___
 ### <<< Lab 1 - Govern AI Agent Identity >>>
-#### Digital Staff Identity (e.g. Who, Role, Permission)
-**Zero Trust Access Gateway**
+#### Govern Digital Staff Identity (e.g. Who, Role, Permission)
+**Connect to Zero Trust Access Gateway**
 + Check agent name in the "User" field
   + Check Active Session by
     + Access > Overview > Active Session
       + If things go well, you should see "webagent01" in the "user" field
 
-**Cherry Studio**
+**Browse Cherry Studio**
 + Click "New Task" next to Cherry Assistant (Not Cherry Support)
   + Always use "New Task", or you may get a cached result. >>
 + Click the "DeepSeek" icon and change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
@@ -103,10 +103,11 @@ ___
   + What time is it?
     + Question : Do you notice anything special?
   + What LLM is it?
+    + Owen, right?
   + When Qwen 3.5 (27B parameters) release?
     + Question : How the LLM know the current time?
 
-**Syslog Watcher**
+**Check Syslog Watcher**
 + Set Refresh to "Auto: OFF"
 + Click "Refresh"
 + Find syslog by setting keyword = "Rule" and then click "Prev"
