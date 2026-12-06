@@ -111,7 +111,7 @@ ___
 + Set Refresh to "Auto: OFF"
 + Click "Refresh"
 + Find syslog by setting keyword = "Rule" and then click "Prev"
-  + Sample ref. of "Find" setting
+  + Sample of "Find" setting
     + <img width="1270" height="200" alt="image" src="https://github.com/user-attachments/assets/844578b9-84ea-48b4-b709-f99cee06f6cd" />
   + Question : webagent01 belongs to which Group (NetOps/SecOps/DevOps)?
     + FYI, Control Policy can be set on User/Agent level and/or Group level
