@@ -96,14 +96,15 @@ ___
       + If things go well, you should see "webagent01" in the "user" field
 
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support)
+  + Always use "New Task", or you may get a cached result. >>
 + Click the "DeepSeek" icon and change "DeepSeek-V4.1-Flash" to "Qwen3.5 27B"
 + Type the following in the chatbot
   + What time is it?
     + Question : Do you notice anything special?
   + What LLM is it?
   + When Qwen 3.5 (27B parameters) release?
-    + Question : mmm... How the LLM know the current time?
+    + Question : How the LLM know the current time?
 
 **Syslog Watcher**
 + Set Refresh to "Auto: OFF"
@@ -126,7 +127,8 @@ ___
   + [API Top 10 Risks 2023](https://api-security.owasp.org/editions/2023/en/0x11-t10/)
 
 **Cherry Studio**
-+ Click "New Task" next to Cherry Assistant (Not Cherry Support) << Always do this, or you may get a cached result. >>
++ Click "New Task" next to Cherry Assistant (Not Cherry Support)
+  + Always use "New Task", or you may get a cached result. >>
 + Change "Qwen3.5 27B" to "DeepSeek-V4.1-Flash"
 + Type the following in the chatbot
   + What time is it?
