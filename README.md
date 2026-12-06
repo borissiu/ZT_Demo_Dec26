@@ -49,8 +49,6 @@ ___
     ```
     
 + **If "Ctrl+Shift+V" doesn't work for Windows machine, please type the following commands (The longest token is different from above!!!)**
-
-**WebShell to API_MCP_Server**
   + ```
     su - ubuntu
     cd ZT_MCP
