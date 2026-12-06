@@ -71,8 +71,8 @@ ___
   + If things go well, it will return an IP
 + Check Cherry Studio MCP Server connection status
   + Click "Setting" icon on the lower left corner
-  + Disable and then Re-enable MCP_Server
-    + If things go well, the "Red" dot will becomes "Green"
+  + Disable and then Re-enable MCP_Server by toggle the Button on the right
+    + If things go well, the "Red" dot on the left will becomes "Green"
   + Click "Back" on the upper left corner
 
 + Run "Syslog Watcher" in Client
